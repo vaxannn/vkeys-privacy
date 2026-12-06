@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>VKeys — Privacy Policy / Գաղտնիության քաղաքականություն</title>
+<style>
+  :root {
+    --bg: #ffffff;
+    --card: #f5f6f8;
+    --text: #111318;
+    --muted: #5a6170;
+    --accent: #3b66f5;
+    --border: rgba(0, 0, 0, 0.08);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0e1016;
+      --card: #171a24;
+      --text: #f3f5f8;
+      --muted: #9aa3b2;
+      --accent: #6891ff;
+      --border: rgba(255, 255, 255, 0.09);
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    padding: 36px 20px 72px;
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.65;
+  }
+  .wrap { max-width: 760px; margin: 0 auto; }
+  header {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    margin-bottom: 28px;
+    padding-bottom: 18px;
+    border-bottom: 1px solid var(--border);
+  }
+  h1 { margin: 0; font-size: 28px; font-weight: 800; letter-spacing: -0.3px; }
+  .subtitle { color: var(--muted); font-size: 14px; margin-top: 4px; }
+  .lang-switch {
+    display: inline-flex;
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 3px;
+    gap: 3px;
+  }
+  .lang-switch button {
+    border: none;
+    background: transparent;
+    color: var(--muted);
+    padding: 7px 14px;
+    border-radius: 7px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+  }
+  .lang-switch button.active {
+    background: var(--accent);
+    color: #fff;
+  }
+  .badge {
+    display: inline-block;
+    background: rgba(52, 199, 89, 0.14);
+    color: #28a745;
+    font-size: 13px;
+    font-weight: 600;
+    padding: 6px 12px;
+    border-radius: 99px;
+    margin-bottom: 18px;
+  }
+  section {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 20px 22px;
+    margin-bottom: 16px;
+  }
+  h2 { margin: 0 0 10px; font-size: 18px; font-weight: 700; }
+  p { margin: 0 0 10px; }
+  p:last-child { margin-bottom: 0; }
+  ul { margin: 8px 0 0; padding-left: 20px; }
+  li { margin-bottom: 6px; }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  footer {
+    margin-top: 28px;
+    color: var(--muted);
+    font-size: 13px;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+  .hidden { display: none; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div>
+      <h1>VKeys</h1>
+      <div class="subtitle" id="sub">Privacy Policy · Effective December 2026</div>
+    </div>
+    <div class="lang-switch">
+      <button id="btn-en" class="active" onclick="setLang('en')">English</button>
+      <button id="btn-hy" onclick="setLang('hy')">Հայերեն</button>
+    </div>
+  </header>
+
+  <div id="content-en">
+    <div class="badge">100% Offline · Zero Data Collection · No Tracking</div>
+
+    <section>
+      <h2>1. Summary</h2>
+      <p>VKeys is an offline multilingual iOS keyboard (Armenian, English, Russian) designed with privacy first. We do <strong>not</strong> collect, transmit, store on external servers, sell, or share anything you type, copy, or configure.</p>
+    </section>
+
+    <section>
+      <h2>2. Data Stored Strictly on Your Device</h2>
+      <p>All data used by VKeys stays exclusively inside your iPhone’s local storage:</p>
+      <ul>
+        <li><strong>Keyboard Settings &amp; Themes:</strong> Layout preferences, custom themes, and background images you pick from your photo library are stored locally in the app’s private App Group container.</li>
+        <li><strong>Personal Lexicon:</strong> To provide better word suggestions and next-word predictions, VKeys learns frequently used words and word pairs locally on your device. You can view, edit, or delete all learned words at any time in <em>Settings → My Words / Word Pairs</em>.</li>
+        <li><strong>Clipboard History (User-Initiated Only):</strong> If you tap the clipboard icon (📋) on the keyboard, VKeys reads the current system pasteboard solely at your explicit request and stores items locally on your device. VKeys never polls or reads your clipboard automatically in the background. You can delete individual items or clear the entire clipboard history at any time.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>3. About “Allow Full Access”</h2>
+      <p>Core typing (Armenian, English, Russian layouts, transliteration, offline dictionary suggestions, typo correction, and emojis) works completely <strong>without</strong> enabling “Allow Full Access”.</p>
+      <p>“Allow Full Access” is strictly optional and is only required by iOS to allow the keyboard extension to read your local themes and settings from the main app (via the local App Group), play haptic feedback, and access the user-triggered Clipboard panel. Even when “Allow Full Access” is enabled, <strong>VKeys makes zero network requests</strong> and never sends any keystrokes or data off your device.</p>
+    </section>
+
+    <section>
+      <h2>4. Third-Party Services &amp; Analytics</h2>
+      <p>VKeys contains <strong>no</strong> analytics SDKs, <strong>no</strong> advertising networks, <strong>no</strong> crash-reporting trackers, and <strong>no</strong> external servers.</p>
+    </section>
+
+    <section>
+      <h2>5. Children’s Privacy</h2>
+      <p>Because VKeys does not collect any personal information from any user, it complies with children’s privacy regulations including COPPA.</p>
+    </section>
+
+    <section>
+      <h2>6. Contact</h2>
+      <p>If you have any questions about this Privacy Policy, please contact us at <a href="mailto:vahans10@yahoo.com">vahans10@yahoo.com</a> or visit the <a href="./support.html">Support Page</a>.</p>
+    </section>
+  </div>
+
+  <div id="content-hy" class="hidden">
+    <div class="badge">100% Օֆլայն · Տվյալներ չեն հավաքվում · Հետևում չկա</div>
+
+    <section>
+      <h2>1. Հիմնական սկզբունք</h2>
+      <p>VKeys-ը լիովին օֆլայն բազմալեզու ստեղնաշար է iOS-ի համար (հայերեն, անգլերեն, ռուսերեն)։ Մենք <strong>չենք</strong> հավաքում, չենք փոխանցում արտաքին սերվերներ, չենք վաճառում և չենք կիսվում ձեր տպած տեքստերով, պատճենած տվյալներով կամ կարգավորումներով։</p>
+    </section>
+
+    <section>
+      <h2>2. Տվյալներ, որոնք պահվում են բացառապես ձեր սարքում</h2>
+      <ul>
+        <li><strong>Կարգավորումներ և թեմաներ․</strong> Ստեղնաշարի կարգավորումները, ընտրված թեմաները և ձեր ընտրած ֆոնի նկարները պահվում են միայն ձեր iPhone-ում (տեղային App Group պահոցում)։</li>
+        <li><strong>Անձնական բառարան․</strong> Առաջարկներն ու ուղղումները բարելավելու համար VKeys-ը տեղային բազայում հիշում է ձեր հաճախ գրած բառերն ու բառազույգերը։ Դրանք կարող եք ցանկացած պահի դիտել, խմբագրել կամ ջնջել <em>Կարգավորումներ → Իմ բառերը / Բառազույգեր</em> բաժիններում։</li>
+        <li><strong>Clipboard պատմություն (միայն ձեր սեղմումով)․</strong> Համակարգի clipboard-ը կարդացվում է բացառապես այն պահին, երբ դուք ինքներդ սեղմում եք ստեղնաշարի 📋 կոճակը։ Ֆոնային ավտոմատ ընթերցում չկա, և պատմությունը պահվում է միայն ձեր սարքում։</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>3. «Allow Full Access» թույլտվության մասին</h2>
+      <p>Հիմնական տպելը (հայերեն, անգլերեն, ռուսերեն, տրանսլիտ, օֆլայն բառարան, սխալների ուղղում և էմոջիներ) լիարժեք աշխատում է նաև <strong>առանց</strong> «Allow Full Access»-ի։</p>
+      <p>«Allow Full Access»-ը կամընտրական է և անհրաժեշտ է միայն iOS-ի սահմանափակումների պատճառով՝ հավելվածում ընտրված թեմաներն ու կարգավորումները ստեղնաշարին փոխանցելու, Haptic feedback-ի և ձեռքով բացվող Clipboard պանելի համար։ Անգամ Full Access-ը միացնելու դեպքում <strong>VKeys-ը որևէ ինտերնետային հարցում չի կատարում</strong>։</p>
+    </section>
+
+    <section>
+      <h2>4. Երրորդ կողմի ծառայություններ</h2>
+      <p>VKeys-ը չի պարունակում գովազդային, վերլուծական (analytics) կամ հետևող (tracking) գրադարաններ և չի կապվում արտաքին սերվերների հետ։</p>
+    </section>
+
+    <section>
+      <h2>5. Կապ</h2>
+      <p>Հարցերի դեպքում գրեք մեզ՝ <a href="mailto:vahans10@yahoo.com">vahans10@yahoo.com</a> կամ այցելեք <a href="./support.html">Աջակցության էջ</a>։</p>
+    </section>
+  </div>
+
+  <footer>
+    <span>© 2026 VKeys</span>
+    <a href="./support.html">Support / Աջակցություն</a>
+  </footer>
+</div>
+
+<script>
+function setLang(lang) {
+  document.getElementById('content-en').classList.toggle('hidden', lang !== 'en');
+  document.getElementById('content-hy').classList.toggle('hidden', lang !== 'hy');
+  document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+  document.getElementById('btn-hy').classList.toggle('active', lang === 'hy');
+  document.getElementById('sub').textContent = lang === 'en'
+    ? 'Privacy Policy · Effective December 2026'
+    : 'Գաղտնիության քաղաքականություն · Դեկտեմբեր 2026';
+}
+</script>
+</body>
+</html>
